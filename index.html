@@ -379,6 +379,32 @@
         <td width="100%" valign="cent">
           <heading>Publications</heading> <br><br>
 
+          <div onmouseover="document.getElementById('memq').style.display = 'block';"
+            onmouseout="document.getElementById('memq').style.display='none';">
+            <a href="https://arxiv.org/abs/2605.08374" target="_blank">
+              <papertitle>MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs</papertitle>
+            </a><br>
+            <b>Junwei Liao</b>*,
+            Haoting Shi*,
+            <a href="https://skyriver-2000.github.io/" target="_blank" rel="noopener">Ruiwen Zhou</a>,
+            Jiaqian Wang,
+            <a href="https://shengtao-zhang-research.zst3205914485.chatgpt.site/" target="_blank" rel="noopener">Shengtao Zhang</a>,
+            Wei Zhang,
+            <a href="https://yingwen.io/en/" target="_blank" rel="noopener">Ying Wen</a>,
+            Zhiyu Li,
+            Feiyu Xiong,
+            Bo Tang,
+            <a href="https://wnzhang.net/" target="_blank">Weinan Zhang</a>,
+            <a href="https://scholar.google.com/citations?user=Zt1WFtQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Muning Wen</a>
+            <br><em>The Fifteenth International Conference on Learning Representations (ICLR)</em>, 2027<br>
+            <a href="https://arxiv.org/abs/2605.08374" target="_blank">arXiv</a> /
+            <a href="https://github.com/jwliao-ai/MemQ" target="_blank">code</a> /
+            <a href="files/bibtex/memq.bib" download="memq.bib">BibTeX</a>
+          </div>
+          <div id="memq" style="display:none">
+            We introduce MemQ, the first provenance-based credit assignment method for episodic memory valuation. MemQ applies TD(λ) eligibility traces to memory Q-values, propagating credit backward through a provenance DAG that records memory retrieval dependencies. We formalize the setting as an Exogenous-Context MDP and achieve the highest success rate across all six benchmarks spanning OS interaction, function calling, code generation, multimodal reasoning, embodied reasoning, and expert-level QA.
+          </div><br>
+
           <div onmouseover="document.getElementById('mem-rl').style.display = 'block';"
             onmouseout="document.getElementById('mem-rl').style.display='none';">
             <a href="https://arxiv.org/abs/2601.03192" target="_blank">
@@ -499,32 +525,6 @@
 
         <tr><td width="100%" valign="middle">
           <heading>Preprints</heading> <br><br>
-
-          <div onmouseover="document.getElementById('memq').style.display = 'block';"
-            onmouseout="document.getElementById('memq').style.display='none';">
-            <a href="https://arxiv.org/abs/2605.08374" target="_blank">
-              <papertitle>MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs</papertitle>
-            </a><br>
-            <b>Junwei Liao</b>*,
-            Haoting Shi*,
-            <a href="https://skyriver-2000.github.io/" target="_blank" rel="noopener">Ruiwen Zhou</a>,
-            Jiaqian Wang,
-            <a href="https://shengtao-zhang-research.zst3205914485.chatgpt.site/" target="_blank" rel="noopener">Shengtao Zhang</a>,
-            Wei Zhang,
-            <a href="https://yingwen.io/en/" target="_blank" rel="noopener">Ying Wen</a>,
-            Zhiyu Li,
-            Feiyu Xiong,
-            Bo Tang,
-            <a href="https://wnzhang.net/" target="_blank">Weinan Zhang</a>,
-            <a href="https://scholar.google.com/citations?user=Zt1WFtQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Muning Wen</a>
-            <br><em>arXiv</em>, 2026<br>
-            <a href="https://arxiv.org/abs/2605.08374" target="_blank">arXiv</a> /
-            <a href="https://github.com/jwliao-ai/MemQ" target="_blank">code</a> /
-            <a href="files/bibtex/memq.bib" download="memq.bib">BibTeX</a>
-          </div>
-          <div id="memq" style="display:none">
-            We introduce MemQ, the first provenance-based credit assignment method for episodic memory valuation. MemQ applies TD(λ) eligibility traces to memory Q-values, propagating credit backward through a provenance DAG that records memory retrieval dependencies. We formalize the setting as an Exogenous-Context MDP and achieve the highest success rate across all six benchmarks spanning OS interaction, function calling, code generation, multimodal reasoning, embodied reasoning, and expert-level QA.
-          </div><br>
 
           <div onmouseover="document.getElementById('agent-protocol-survey').style.display = 'block';"
             onmouseout="document.getElementById('agent-protocol-survey').style.display='none';">
